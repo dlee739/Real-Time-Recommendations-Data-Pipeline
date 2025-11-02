@@ -1,0 +1,19 @@
+# Terraform state and cache
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+crash.log
+*.tfvars
+
+# Python/IDE
+__pycache__/
+.venv/
+.idea/
+.vscode/
+.DS_Store
+
+# Build artifacts
+terraform/assets/transformation_lambda/lambda.zip
+
+# Assignment doc (keep repo portfolio-focused)
+C1_W4_Assignment.md
